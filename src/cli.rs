@@ -1,7 +1,7 @@
 use clap::{Parser, Subcommand};
 
 #[derive(Parser)]
-#[command(name = "cxpkg")]
+#[command(name = "cxp")]
 #[command(version = "0.1.0")]
 #[command(about = "CentrexOS Unified Package Manager")]
 pub struct Cli {
